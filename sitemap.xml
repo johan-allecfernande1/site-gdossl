@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://johan-allecfernande1.github.io/site-gdossl/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://johan-allecfernande1.github.io/site-gdossl/</loc>
+</url>
+<url>
+<loc>https://johan-allecfernande1.github.io/site-gdossl/les-infos-qui-comptent-2/</loc>
+<lastmod>2026-11-11T16:52:15+01:00</lastmod>
+</url>
+<url>
+<loc>https://johan-allecfernande1.github.io/site-gdossl/nes-dans-le-denivele/</loc>
+<lastmod>2026-11-12T01:11:51+01:00</lastmod>
+<image:image>
+<image:loc>https://johan-allecfernande1.github.io/site-gdossl/media/posts/13/trail-runner-wildflowers.webp</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://johan-allecfernande1.github.io/site-gdossl/plus-haut-plus-loin/</loc>
+<lastmod>2026-11-20T21:49:42+01:00</lastmod>
+</url>
+<url>
+<loc>https://johan-allecfernande1.github.io/site-gdossl/questions-reponses/</loc>
+<lastmod>2026-11-11T16:50:51+01:00</lastmod>
+</url>
+<url>
+<loc>https://johan-allecfernande1.github.io/site-gdossl/trouvez-votre-prochaine-ligne/</loc>
+<lastmod>2026-11-12T01:12:33+01:00</lastmod>
+<image:image>
+<image:loc>https://johan-allecfernande1.github.io/site-gdossl/media/posts/10/trail-shoes-leaves.webp</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://johan-allecfernande1.github.io/site-gdossl/media/posts/10/forest-trail-2.webp</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://johan-allecfernande1.github.io/site-gdossl/media/posts/10/Raven-trail.webp</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://johan-allecfernande1.github.io/site-gdossl/media/posts/10/Summit-trail.webp</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+</url>
+</urlset>
